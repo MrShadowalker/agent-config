@@ -33,7 +33,7 @@ cp -r /tmp/agent-config/skills/glitch-art-style ~/.claude/skills/
 
 ### 其他大模型
 
-把 `skills/glitch-art-style/SKILL.md` 和 `skills/glitch-art-style/assets/template.html` 发给它，说「按 SKILL.md 做一页故障艺术风分享页」。
+把整个 `skills/glitch-art-style/` 目录（`SKILL.md` 和 `assets/` 里的 `template.html`、`cindy-original.md`）发给它，说「按 SKILL.md 做一页故障艺术风分享页」。
 
 ## glitch-art-style 是什么
 
